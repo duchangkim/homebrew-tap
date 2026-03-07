@@ -1,26 +1,26 @@
 class UsageMonitor < Formula
   desc "Real-time Claude rate limit monitoring for AI coding agents"
   homepage "https://github.com/duchangkim/agentic-usage-monitor"
-  version "0.0.15"
+  version "0.0.16"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.15/usage-monitor-darwin-arm64.tar.gz"
-      sha256 "e71fdcf87e60e0f0b37f095232d7ce367592aa041261788a74002ff8611b9972"
+      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.16/usage-monitor-darwin-arm64.tar.gz"
+      sha256 "0827e3213e70d2e05bbb4e19903c2834c3d5ede5c92126a64df5131b1b79fc38"
     else
-      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.15/usage-monitor-darwin-x64.tar.gz"
-      sha256 "f20c7be81bd56cb57df2dee5edee202e3bbd598843206961cb6027a9be1c3bd5"
+      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.16/usage-monitor-darwin-x64.tar.gz"
+      sha256 "b5a1d7764618e8e65e0d62411db6182a2a21cd4208bfb1a90949ce80c40adeff"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.15/usage-monitor-linux-arm64.tar.gz"
-      sha256 "692f5465854422cb5a00de9332091a77ed3ed28f4a6f1d91bb614ca7afb68d53"
+      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.16/usage-monitor-linux-arm64.tar.gz"
+      sha256 "c8fefd6efea212411b50466976b82fecda2242ab486eaf5c7fe6f2ad9cfc6f1c"
     else
-      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.15/usage-monitor-linux-x64.tar.gz"
-      sha256 "c2c1d336d0f6fa1d454ce80968a6870ceee6569538f3cbe2f7bc898f01c0d41f"
+      url "https://github.com/duchangkim/agentic-usage-monitor/releases/download/v0.0.16/usage-monitor-linux-x64.tar.gz"
+      sha256 "b80ab38db85d43dabbcf3db17cf7cefbdb701dd36a452517c9a61ae60e945df2"
     end
   end
 
